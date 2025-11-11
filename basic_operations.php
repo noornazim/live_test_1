@@ -10,7 +10,7 @@ echo "Application: " . APP_NAME . "<br><br>";
 $num1 = 25;
 $num2 = 15;
 
-// ✅ Perform arithmetic operations
+// Perform arithmetic operations
 $addition = $num1 + $num2;
 $subtraction = $num1 - $num2;
 $multiplication = $num1 * $num2;
@@ -33,3 +33,4 @@ if ($num1 > $num2) {
 
 // Ternary operator to check if the sum is even or odd
 echo ($addition % 2 == 0) ? "The sum is even.<br>" : "The sum is odd.<br>";
+?>
